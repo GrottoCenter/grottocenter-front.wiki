@@ -1,3 +1,4 @@
+
 # Introduction
 If you want to help Grottocenter to be understandable all over the world, you are on the right place!
 Grottocenter uses [Transifex](https://www.transifex.com/) for the translation process. 
@@ -25,61 +26,9 @@ First, you need to bee registered to Grottocenter's Transifex (see [Pre-requisit
 
 ## Add a translatable expression to Transifex
 
-### :warning: This part is deprecated and will be updated soon
+When you are submitting a Pull Request, update the `lang/en.json` file with the new keys you used in your code (use the alphabetical order!). The file will be automatically pulled by Transifex when your Pull Request is merged into develop.
 
-Follow this link => [https://www.transifex.com/wikicaves/grottocenter/v3_localisation/](https://www.transifex.com/wikicaves/grottocenter/v3_localisation/). 
-
-Click on **"English"** and **"Download the ressource"**. This is the list of all the translations available in Grottocenter, in English, in JSON format.
-
-Add expressions at the end of the file (respect the JSON syntax!) with the key and the value being your expression in english.
-
-Once you are done go back to [Grottocenter's Transifex Ressources](https://www.transifex.com/wikicaves/grottocenter/v3_localisation/). Click the **"Update source file"** button and upload your new JSON file. The website checks the validity of your JSON for you: if it's not correct, take a closer look to your additions and fix the syntax issues :wink: 
-
-### Placeholders
-
-Transifex allows placeholders in the expressions. This can help you if you want your expression to be dynamic.
-
-Example: 
-
-`"The distance between Paris and Tokyo is 9710 km."`
-
-To make this expression translatable and dynamic, use the following syntax in the JSON file: 
-
-`"The distance between {0} and {1} is {2} km."`
-
-This way, your expression can be used with any cities and distance :confetti_ball: 
-
-## How do I use Transifex in the application?
-
-On the React project, we use [React-intl](https://formatjs.io/docs/react-intl) to handle the translation.
-We can use the `useIntl` hook
-
-```js
-import { useIntl } from 'react-intl';
-...
-const { formatMessage } = useIntl()
-<p>
- {formatMessage({ id: 'this is a text that needs to be translated.})}
-</P
-```
-
-Or the custom component `Translate`
-
-```js
-import Translate from 'components/common/Translate';
-...
-<h1>
-    <Translate>My Title</Translate>
-</h1>
-
-<p>
-    <Translate>This is a text that needs to be translated.</Translate>
-</p>
-```
-
-## Automatic Pull Request :warning:: Work in progress
-
-Transifex can now be linked to Github (see article [here](https://docs.transifex.com/transifex-github-integrations/github-tx-ui)) and push new translation files to the repo. The settings used are the following ones:
+Transifex is linked to Github (see article [here](https://docs.transifex.com/transifex-github-integrations/github-tx-ui)) and push new translation files to the repo automatically when a language has 100% of the strings translated. The settings used are the following ones:
 
 ```yaml
 filters:
@@ -92,4 +41,36 @@ filters:
     translation_files_expression: packages/web-app/src/lang/<lang>.json
 ```
 
-This feature is currently tested, expect some changes in the future :wink: 
+### Placeholders
+
+Transifex allows placeholders in the expressions. This can help you if you want your expression to be dynamic.
+
+Example: 
+`"The distance between Paris and Tokyo is 9710 km."`
+
+To make this expression translatable and dynamic, use the following syntax in the JSON file: 
+`"The distance between {city1} and {city2} is {distance} km."`
+
+This way, your expression can be used with any cities and distance :confetti_ball: 
+
+## How do I use Transifex in the application?
+
+On the React project, we use [React-intl](https://formatjs.io/docs/react-intl) to handle the translation.
+We can use the `formatMessage()` function from the `useIntl` hook
+
+```js
+import { useIntl } from 'react-intl';
+...
+const { formatMessage } = useIntl()
+...
+<p>
+	{formatMessage({
+    id: 'distance.between.cities',
+    defaultMessage: `The distance between {city1} and {city2} is {distance} km.`
+	}, {
+    city1: 'Paris',
+		city2: 'Tokyo',
+		distance: 9710
+	})}
+</p>
+```
