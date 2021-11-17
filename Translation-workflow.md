@@ -12,7 +12,7 @@ Then, you need to ask a Wikicaves administrator to add you to the [Grottocenter'
 
 ## Help to translate Grottocenter
 
-Once you are registered to Grottocenter's Transifex (see [Pre-requisites section](#pre-requisites)), follow this link => [https://www.transifex.com/wikicaves/grottocenter/translate/#](https://www.transifex.com/wikicaves/grottocenter/translate/#).
+Once you are registered to Grottocenter's Transifex (see [Pre-requisites section](#pre-requisites)), follow [this link](https://www.transifex.com/wikicaves/grottocenter/translate/#resource/packages-web-app-src-lang-en-json--develop) to translate the "V3_localisation" resource.
 
 You will be asked to choose a translation language. For your language, at the left, you will find all the english expressions used in Grottocenter. You can filter them (ex: display only the "not translated" ones). Click on an expression and, in the middle, you will be able to enter its translation.
 
