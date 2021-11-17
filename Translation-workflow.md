@@ -19,7 +19,6 @@ You will be asked to choose a translation language. For your language, at the le
 
 The translations are pulled by the developers and put online from time to time. Be patient :wink: 
 
-
 # Developers
 
 First, you need to bee registered to Grottocenter's Transifex (see [Pre-requisites section](#pre-requisites)).
@@ -79,3 +78,20 @@ import Translate from 'components/common/Translate';
     <Translate>This is a text that needs to be translated.</Translate>
 </p>
 ```
+
+## Automatic Pull Request :warning:: Work in progress
+
+Transifex can now be linked to Github (see article [here](https://docs.transifex.com/transifex-github-integrations/github-tx-ui)) and push new translation files to the repo. The settings used are the following ones:
+
+```yaml
+filters:
+  - filter_type: file
+    # all supported i18n types: https://docs.transifex.com/formats
+    file_format: KEYVALUEJSON
+    source_language: en
+    source_file: packages/web-app/src/lang/en.json
+    # path expression to translation files, must contain <lang> placeholder
+    translation_files_expression: packages/web-app/src/lang/<lang>.json
+```
+
+This feature is currently tested, expect some changes in the future :wink: 
