@@ -63,14 +63,19 @@ import { useIntl } from 'react-intl';
 ...
 const { formatMessage } = useIntl()
 ...
+
+const MyComponent = () => (
 <p>
-	{formatMessage({
-    id: 'distance.between.cities',
-    defaultMessage: `The distance between {city1} and {city2} is {distance} km.`
-	}, {
-    city1: 'Paris',
-		city2: 'Tokyo',
-		distance: 9710
-	})}
+    {
+    formatMessage({
+        id: 'distance.between.cities',
+        defaultMessage: `The distance between {city1} and {city2} is {distance} km.`
+    }, {
+        city1: 'Paris',
+        city2: 'Tokyo',
+        distance: 9710
+    })
+}
 </p>
+);
 ```
