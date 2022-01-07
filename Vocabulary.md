@@ -1,0 +1,1 @@
+# See the [Grottocenter's API Wiki page](https://github.com/GrottoCenter/Grottocenter3/wiki/Vocabulary)
