@@ -22,8 +22,6 @@ The translations are pulled by the developers and put online from time to time. 
 
 # Developers
 
-First, you need to bee registered to Grottocenter's Transifex (see [Pre-requisites section](#pre-requisites)).
-
 ## Add a translatable expression to Transifex
 
 When you are submitting a Pull Request, update the `lang/en.json` file with the new keys you used in your code (use the alphabetical order!). The file will be automatically pulled by Transifex when your Pull Request is merged into develop.
