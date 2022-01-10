@@ -1,3 +1,9 @@
+### Some tips for developing a new feature
+
+- Code with your browser console opened and fix the React warnings / errors.
+- Add your new translation strings to en.json (see [Translation Workflow](https://github.com/GrottoCenter/grottocenter-front/wiki/Translation-workflow)).
+- Be precise about your component's PropTypes.
+
 ### Folder structure
 
 - **actions** ➡️ Redux actions
