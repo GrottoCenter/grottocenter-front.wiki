@@ -15,3 +15,10 @@
 - **hooks** ➡️ custom Grottocenter's hooks
 - **pages** ➡️ complex component displayed as a page in Grottocenter (i.e. the main purpose of an url, taking all the space on the screen)
 - **reducers** ➡️ Redux reducers
+
+### Tools
+
+- IDE (VSCode or Webstorm)
+- IDE plugin for prettier and ESLint and React
+- React Dev Tools web browser extension : https://addons.mozilla.org/fr/firefox/addon/react-devtools/
+- ...
