@@ -23,5 +23,5 @@
 - React Dev Tools web browser extension : https://addons.mozilla.org/fr/firefox/addon/react-devtools/
 inspect the app from your browser and understand which React component is used : 
 ![aide](https://user-images.githubusercontent.com/985903/178616334-d6875dcf-82e2-45ee-be22-73394290481c.png)
-
+- Redux Dev tools web browser extension
 - ...
