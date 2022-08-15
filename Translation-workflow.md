@@ -1,14 +1,14 @@
 
 # Introduction
 If you want to help Grottocenter to be understandable all over the world, you are on the right place!
-Grottocenter uses [Transifex](https://www.transifex.com/) for the translation process. 
+Grottocenter uses [Transifex](https://www.transifex.com/) for the translation process.
+
+# Traductors
 
 ## Pre-requisites
 
 First, create a [Transifex](https://www.transifex.com/signup) account.
 Then, you need to ask a Wikicaves administrator to add you to the [Grottocenter's Transifex](https://www.transifex.com/wikicaves/grottocenter/v3_localisation/).
-
-# Non-developpers
 
 ## Help to translate Grottocenter
 
