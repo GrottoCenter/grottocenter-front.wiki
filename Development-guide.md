@@ -3,6 +3,7 @@
 - Code with your browser console opened and fix the React warnings / errors.
 - Add your new translation strings to en.json (see [Translation Workflow](https://github.com/GrottoCenter/grottocenter-front/wiki/Translation-workflow)).
 - Be precise about your component's PropTypes.
+- Don't use `// estlint-disable` comment without an excellent reason to do so. Moreover, the reason must be explicitly written in a comment before the rule disabling. ESLint is your friend, not your enemy: don't ignore its warnings 😉 
 
 ### Folder structure
 
