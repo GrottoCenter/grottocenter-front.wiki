@@ -6,6 +6,13 @@
 - Don't use `// estlint-disable` comment without an excellent reason to do so. Moreover, the reason must be explicitly written in a comment before the rule disabling. ESLint is your friend, not your enemy: don't ignore its warnings 😉 
 - Use issues and pull requests templates.
 
+### File examples (⚠️ to be completed)
+
+Here is a list of files following the best practices in Grottocenter. Don't hesitate to copy them for your own features! 
+
+- Reducer ➡️ [NotificationsReducer](https://github.com/GrottoCenter/grottocenter-front/blob/develop/packages/web-app/src/reducers/NotificationsReducer.js) (use Reducer status)
+
+
 ### Folder structure
 
 - **actions** ➡️ Redux actions
